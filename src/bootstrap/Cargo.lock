@@ -106,6 +106,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "cc"
+version = "1.2.62+1"
+source = "git+https://github.com/ProjectZKM/cc-rs.git?branch=Triple_mips-zkm-zkvm-elf-1.2.62#eac2cba6685736ca7f1002e337c1342c7c2c527e"
+dependencies = [
+ "shlex",
+]
+
+[[package]]
 name = "cfg-if"
 version = "1.0.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
