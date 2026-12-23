@@ -43,7 +43,7 @@ name = "bootstrap"
 version = "0.0.0"
 dependencies = [
  "build_helper",
- "cc",
+ "cc 1.2.62+1",
  "chrono",
  "clap",
  "clap_complete",
@@ -108,8 +108,9 @@ dependencies = [
 [[package]]
 name = "cc"
 version = "1.2.62+1"
-source = "git+https://github.com/ProjectZKM/cc-rs.git?branch=Triple_mips-zkm-zkvm-elf-1.2.62#eac2cba6685736ca7f1002e337c1342c7c2c527e"
+source = "git+https://github.com/ProjectZKM/cc-rs.git?branch=Triple_mips-zkm-zkvm-elf-1.2.62#21636b3d1daaa8ea0bb72f366f41d58d150d4743"
 dependencies = [
+ "find-msvc-tools",
  "shlex",
 ]
 
@@ -181,7 +182,7 @@ version = "0.1.54"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e7caa3f9de89ddbe2c607f4101924c5abec803763ae9534e4f4d7d8f84aa81f0"
 dependencies = [
- "cc",
+ "cc 1.2.62",
 ]
 
 [[package]]
@@ -397,7 +398,7 @@ version = "0.1.20"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "5fda04ab3764e6cde78b9974eec4f779acaba7c4e84b36eca3cf77c581b85d27"
 dependencies = [
- "cc",
+ "cc 1.2.62",
  "libc",
  "pkg-config",
 ]
